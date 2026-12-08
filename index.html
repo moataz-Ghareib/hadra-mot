@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>مطعم وادي حضرموت | كوالالمبور – Wadi Hadramawt Restaurant</title>
+<meta name="description" content="مطعم وادي حضرموت في كوالالمبور منذ 2010: مندي وحنيذ ومضغوط ومشاوي وأطباق يمنية وعربية أصيلة." />
+<meta name="theme-color" content="#120a0a" />
+<link rel="icon" href="assets/emblem.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&amp;family=Readex+Pro:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+<body data-page="home">
+<script>try{var d=document.documentElement;if(sessionStorage.getItem("wh-loaded")||matchMedia("(prefers-reduced-motion: reduce)").matches)d.classList.add("no-loader");else{d.classList.add("loading");setTimeout(function(){if(d.classList.contains("loading")){d.classList.remove("loading");dispatchEvent(new Event("wh:loaded"))}},4500)}}catch(e){}</script>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="ld-inner">
+    <svg class="ld-mark" viewBox="-4 -26 128 124" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g class="ld-steam"><path d="M38 -4c-5-6 5-10 0-17"/><path d="M60 -6c-5-6 5-10 0-17"/><path d="M82 -4c-5-6 5-10 0-17"/></g>
+      <path class="ld-line l1" pathLength="100" d="M17 19.5V8a8 8 0 0 1 8-8h50a8 8 0 0 1 8 8v11.5"/>
+      <path class="ld-line l2" pathLength="100" d="M35 39.5V28a8 8 0 0 1 8-8h69a8 8 0 0 1 8 8v63"/>
+      <path class="ld-line l3" pathLength="100" d="M0 92V48a8 8 0 0 1 8-8h50a8 8 0 0 1 8 8v44"/>
+      <text x="33" y="82" text-anchor="middle">W</text><text x="91" y="80" text-anchor="middle">H</text>
+    </svg>
+    <p class="ld-name">وادي حضرموت</p>
+    <p class="ld-tag">WADI HADRAMAWT · SINCE 2010</p>
+    <span class="ld-bar"><i></i></span>
+  </div>
+</div>
+<a href="#main" class="sr" data-t="skip">انتقل إلى المحتوى</a>
+<header class="site" id="top">
+  <div class="wrap hdr">
+    <a href="index.html" class="brand" aria-label="Wadi Hadramawt">
+      <img src="assets/emblem.png" alt="" width="46" height="42" />
+      <span><b data-t="name">وادي حضرموت</b><small>KUALA LUMPUR</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="index.html" data-t="navHome" aria-current="page">الرئيسية</a>
+      <a href="menu.html" data-t="navMenu">المنيو</a>
+      <a href="signature.html" data-t="navSignature">الأكثر طلبًا</a>
+      <a href="feasts.html" data-t="navFeasts">الولائم</a>
+      <a href="story.html" data-t="navStory">قصتنا</a>
+      <a href="visit.html" data-t="navVisit">زورونا</a>
+    </nav>
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="q" data-ph="searchPh" placeholder="ابحث عن مندي، حنيذ، فحسة…" aria-label="Search" />
+    </div>
+    <div class="acts">
+      <button class="lang" id="lang" type="button" aria-label="Language">EN</button>
+      <button class="icon-btn" id="openCart" type="button" aria-label="Cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="badge-count" id="count">0</span></button>
+      <a href="menu.html" class="btn btn-gold" data-t="orderNow">اطلب الآن</a>
+      <button class="icon-btn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mnav" id="mnav">
+  <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" class="q" data-ph="searchPh" placeholder="ابحث عن مندي، حنيذ، فحسة…" aria-label="Search" />
+    </div>
+  <a href="index.html" data-t="navHome" aria-current="page">الرئيسية</a>
+      <a href="menu.html" data-t="navMenu">المنيو</a>
+      <a href="signature.html" data-t="navSignature">الأكثر طلبًا</a>
+      <a href="feasts.html" data-t="navFeasts">الولائم</a>
+      <a href="story.html" data-t="navStory">قصتنا</a>
+      <a href="visit.html" data-t="navVisit">زورونا</a>
+  <a href="menu.html" class="btn btn-gold" data-t="orderNow">اطلب الآن</a>
+</div>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="pill intro" style="animation-delay:.05s"><i></i><span data-t="heroPill">منذ 2010 · قلب كوالالمبور</span></span>
+        <h1 class="display"><span data-t="heroL1">من حضرموت</span><span class="l2" data-t="heroL2">إلى كوالالمبور</span></h1>
+        <p class="hero-script intro" style="animation-delay:.2s" data-t="heroScript">للمأكولات اليمنية والعربية الأصيلة</p>
+        <p class="lead intro" style="animation-delay:.28s" data-t="heroLead">مندي يذوب من العظم، وحنيذ على أصوله، وفحسة تفور في الحجر.</p>
+        <div class="cta intro" style="animation-delay:.36s">
+          <a href="menu.html" class="btn btn-gold"><span data-t="orderNow">اطلب الآن</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+          <a href="menu.html" class="btn btn-line" data-t="browseMenu">تصفّح المنيو</a>
+        </div>
+        <div class="feats intro" style="animation-delay:.44s">
+          <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4Z"/><path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"/></svg><span><b data-t="f1">الأفضل يمنيًا</b><span data-t="f1s">TripAdvisor 2015–2019</span></span></div>
+          <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4-2.5 6-6 6-9.5A6 6 0 0 0 12 6a6 6 0 0 0-6 6.5C6 16 8 19.5 12 22Z"/><path d="M12 6V2"/></svg><span><b data-t="f2">طبخ حضرمي</b><span data-t="f2s">وصفات حضرمية أصيلة</span></span></div>
+          <div class="feat"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.8-4.2-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span><b data-t="f3">اطلب واتساب</b><span data-t="f3s">بدون عمولة تطبيقات</span></span></div>
+        </div>
+      </div>
+      <div class="stage intro" style="animation-delay:.1s" aria-hidden="true">
+        <div class="glow"></div><div class="ring"></div>
+        <div class="plate"><img src="assets/dishes/chicken-mandy.webp" alt="" fetchpriority="high" /></div>
+        <div class="smoke"><span></span><span></span><span></span></div>
+        <img class="since" src="assets/seal.webp" alt="" />
+        <div class="float-card" id="heroCard"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div class="track" id="band"></div></div>
+
+  <section class="sec" style="padding-top:30px" aria-labelledby="catsT">
+    <div class="wrap">
+      <div class="head rv"><div><span class="kicker" data-t="catsK">أقسام المنيو</span><h2 class="title" id="catsT" data-t="catsT">اختر شهيتك</h2></div></div>
+      <div class="cats" id="cats"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:10px" aria-labelledby="awardT">
+    <div class="wrap">
+      <div class="award rv">
+        <img class="award-seal" src="assets/seal.webp" alt="" loading="lazy" />
+        <div class="award-text">
+          <span class="kicker" data-t="awardK">تكريم نفتخر به</span>
+          <h2 class="title" id="awardT" data-t="awardT">أفضل مطعم يمني وعربي في كوالالمبور</h2>
+          <p data-t="awardP">بحسب تصنيف TripAdvisor المبني على تقييمات الخبراء، خمس سنوات متتالية.</p>
+          <div class="award-years" aria-label="2015–2019"><span>2015</span><span>2016</span><span>2017</span><span>2018</span><span>2019</span></div>
+        </div>
+        <div class="award-stats">
+          <div class="stat"><b class="count" data-from="1980" data-to="2010">2010</b><span data-t="st1">سنة التأسيس</span></div>
+          <div class="stat"><b class="count" data-to="200" data-suffix="+">200+</b><span data-t="st2">صنف في المنيو</span></div>
+          <div class="stat"><b class="count" data-to="14">14</b><span data-t="st4">قسمًا في المنيو</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="sigT" style="padding-top:20px">
+    <div class="wrap">
+      <div class="head rv">
+        <div><span class="kicker" data-t="sigK">أطباق الوادي</span><h2 class="title" id="sigT" data-t="sigT">الأكثر طلبًا على سفرتنا</h2><p data-t="sigP">أطباق يرجع لها زبائننا من 2010.</p></div>
+        <a href="signature.html" class="btn btn-line"><span data-t="seeAll">كل الأطباق</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+      </div>
+      <div class="rail" id="sig"></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="kitchenT">
+    <div class="wrap">
+      <div class="head rv"><div><span class="kicker" data-t="kitchenK">تعرّف على المطبخ اليمني</span><h2 class="title" id="kitchenT" data-t="kitchenT">أطباق لها حكاية</h2><p data-t="kitchenP"></p></div></div>
+      <div class="kitchen">
+        <div class="dish-stage rv" id="dishStage" aria-live="polite"></div>
+        <div class="dish-picks" id="dishPicks" role="tablist" aria-label="Dishes"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" aria-labelledby="showT">
+    <div class="wrap">
+      <div class="head rv"><div><span class="kicker" data-t="showK">من الفحم والبحر</span><h2 class="title" id="showT" data-t="showT">سفرة مشاوي وبحريات</h2><p data-t="showP"></p></div></div>
+      <div class="show" id="show"></div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="feastT" style="padding-top:10px">
+    <div class="wrap">
+      <div class="feast rv">
+        <div class="feast-grid">
+          <div>
+            <span class="kicker" data-t="feastK">ولائم وعزائم</span>
+            <h2 class="title" id="feastT" data-t="feastT">ذبيحة كاملة على سفرة واحدة</h2>
+            <p style="color:rgba(255,255,255,.75);margin-top:12px" data-t="feastP"></p>
+            <ul id="feastList"></ul>
+            <div class="cta">
+              <a href="feasts.html" class="btn btn-gold"><span data-t="feastMore">تفاصيل الولائم</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+              <a class="btn btn-line" data-wa="feastMsg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.8-4.2-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span data-t="feastCta">احجز وليمتك على واتساب</span></a>
+            </div>
+          </div>
+          <div class="feast-img"><img src="assets/dishes/whole-lamb.webp" alt="" loading="lazy" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:10px" aria-labelledby="sweetT">
+    <div class="wrap">
+      <div class="head rv"><div><span class="kicker" data-t="sweetK">ختامها حلو</span><h2 class="title" id="sweetT" data-t="sweetT">حلويات ومشروبات تكمّل السفرة</h2></div></div>
+      <div class="sweets" id="sweets"></div>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:20px" aria-labelledby="orderT">
+    <div class="wrap">
+      <div class="head rv" style="justify-content:center;text-align:center"><div style="margin-inline:auto"><span class="kicker" data-t="orderK">اطلب بسهولة</span><h2 class="title" id="orderT" data-t="orderT" style="margin-inline:auto">طلبك في ثلاث خطوات</h2></div></div>
+      <div class="order-steps">
+        <div class="order-step"><span class="os-n">1</span><span class="os-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><b data-t="o1">اختر من المنيو</b><p data-t="o1p"></p></div>
+        <div class="order-step"><span class="os-n">2</span><span class="os-i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><b data-t="o2">راجع سلتك</b><p data-t="o2p"></p></div>
+        <div class="order-step"><span class="os-n">3</span><span class="os-i"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.8-4.2-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></span><b data-t="o3">أرسل على واتساب</b><p data-t="o3p"></p></div>
+      </div>
+      <p style="text-align:center;margin-top:30px"><a href="menu.html" class="btn btn-gold"><span data-t="orderNow">اطلب الآن</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a></p>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="storyT">
+    <div class="wrap story">
+      <div class="rv">
+        <span class="kicker" data-t="storyK">قصتنا</span>
+        <h2 class="title" id="storyT" data-t="storyT">طعم حضرموت في ماليزيا منذ 2010</h2>
+        <p data-t="storyP1"></p>
+        <div class="stats">
+          <div class="stat"><b>2010</b><span data-t="st1">سنة التأسيس</span></div>
+          <div class="stat"><b>200+</b><span data-t="st2">صنف في المنيو</span></div>
+          <div class="stat"><b>5×</b><span data-t="st3">الأفضل على TripAdvisor</span></div>
+        </div>
+        <p style="margin-top:22px"><a href="story.html" class="more"><span data-t="storyMore">اقرأ قصتنا</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a></p>
+      </div>
+      <div class="story-art rv">
+        <img class="seal" src="assets/seal.webp" alt="Wadi Hadramawt · Since 2010" loading="lazy" />
+        <img class="dish" src="assets/dishes/lamb-haneeth.webp" alt="" loading="lazy" />
+        <img class="dish2" src="assets/dishes/adani-tea-pot.webp" alt="" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="visitT" style="padding-top:10px">
+    <div class="wrap teaser">
+      <div class="rv">
+        <span class="kicker" data-t="visitK">زورونا</span>
+        <h2 class="title" id="visitT" data-t="visitT">فرع كوالالمبور</h2>
+        <ul class="contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="footAddrHome" data-t="addr">كوالالمبور، ماليزيا</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-t="hours">للمواعيد والحجوزات، راسلنا على واتساب</span></li>
+        </ul>
+        <a href="visit.html" class="btn btn-gold"><span data-t="visitMore">الموقع والاتجاهات</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+      </div>
+      <div class="mini-map rv">
+        <div class="mm" id="miniMap"><span class="glow-pin"><i></i></span></div>
+        <a href="visit.html" class="label"><span><b data-t="branch">مطعم وادي حضرموت · كوالالمبور</b><small>Kuala Lumpur, Malaysia</small></span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-cta">
+      <div><h2 data-t="ctaT">جوعان؟ سفرتك جاهزة</h2><p data-t="ctaP">اختر أطباقك من المنيو، وتصلنا طلبيتك برسالة واتساب واحدة.</p></div>
+      <div class="cta">
+        <a href="menu.html" class="btn btn-gold"><span data-t="orderNow">اطلب الآن</span><svg class="flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+        <a class="btn btn-wa" data-wa="waHi" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.8-4.2-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg><span data-t="waUs">راسلنا واتساب</span></a>
+      </div>
+      <img class="deco" src="assets/emblem.png" alt="" />
+    </div>
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo.png" alt="Wadi Hadramawt Restaurant" loading="lazy" />
+        <p data-t="footAbout">مطعم وادي حضرموت للمأكولات اليمنية والعربية الأصيلة، في قلب كوالالمبور منذ 2010.</p>
+        <div class="social" id="social"></div>
+      </div>
+      <div class="foot-col"><h3 data-t="fLinks">الصفحات</h3><ul>
+        <li><a href="index.html" data-t="navHome">الرئيسية</a></li><li><a href="menu.html" data-t="navMenu">المنيو</a></li><li><a href="signature.html" data-t="navSignature">الأكثر طلبًا</a></li><li><a href="feasts.html" data-t="navFeasts">الولائم</a></li><li><a href="story.html" data-t="navStory">قصتنا</a></li><li><a href="visit.html" data-t="navVisit">زورونا</a></li>
+      </ul></div>
+      <div class="foot-col"><h3 data-t="fMenu">من المنيو</h3><ul id="footCats"></ul></div>
+      <div class="foot-col"><h3 data-t="fContact">تواصل معنا</h3><ul>
+        <li class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg><a data-map target="_blank" rel="noopener" id="footAddr">كوالالمبور، ماليزيا</a></li>
+        <li class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg><a id="footPhone" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li class="c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="footHours"></span></li>
+      </ul></div>
+    </div>
+  </div>
+  <div class="foot-bottom"><div class="wrap">
+    <span>© <span id="year">2026</span> <span data-t="name">وادي حضرموت</span> · <span data-t="allRights">جميع الحقوق محفوظة</span></span>
+    <span class="since-tag">SINCE 2010 · KUALA LUMPUR</span>
+    <a href="#top" class="to-top" id="backTop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg><span data-t="backTop">للأعلى</span></a>
+  </div></div>
+</footer>
+<button class="cart-bar" id="cartBar" type="button"><span style="display:flex;align-items:center;gap:10px"><span class="n" id="barCount">0</span><span data-t="viewCart">عرض السلة</span></span><span id="barTotal">RM 0</span></button>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-labelledby="cartT" aria-modal="true" role="dialog">
+  <div class="dr-head"><h2 id="cartT" data-t="cartT" style="font-size:1.3rem">سلة الطلب</h2><button class="icon-btn" id="closeCart" type="button" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="dr-body" id="cartBody"></div>
+  <div class="dr-foot" id="cartFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
